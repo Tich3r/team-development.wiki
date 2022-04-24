@@ -5,6 +5,8 @@
 
 
 [Блок А. Запуск проекта](https://github.com/Sly8Fox/team-development/wiki/%D0%91%D0%BB%D0%BE%D0%BA-%D0%90)
+A01 - спонсора нет
+А02 - менеджер Владислав Плотников
 
 [Блок B. Планирование цикла](https://github.com/Sly8Fox/team-development/wiki/%D0%91%D0%BB%D0%BE%D0%BA-B)
 
