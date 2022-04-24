@@ -3,3 +3,5 @@
 [Блок B](https://github.com/Sly8Fox/team-development/wiki/%D0%91%D0%BB%D0%BE%D0%BA-B)
 
 [Блок С](https://github.com/Sly8Fox/team-development/wiki/%D0%91%D0%BB%D0%BE%D0%BA-%D0%A1)
+
+[Блок D]
