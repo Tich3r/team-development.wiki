@@ -9,3 +9,5 @@
 [Блок Е](https://github.com/Sly8Fox/team-development/wiki/%D0%91%D0%BB%D0%BE%D0%BA-E)
 
 [Блок F](https://github.com/Sly8Fox/team-development/wiki/%D0%91%D0%BB%D0%BE%D0%BA-F)
+
+[Блок G](https://github.com/Sly8Fox/team-development/wiki/%D0%91%D0%BB%D0%BE%D0%BA-G)
